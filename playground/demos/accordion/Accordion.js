@@ -40,7 +40,7 @@ accordion-tab > .accordion_btn {
     top: 1.2rem;
     right: 1rem;
     box-sizing: content-box;
-    s: background-color, transform 0.2s ease-out;
+    transition: background-color, transform 0.2s ease-out;
     pointer-events: none;
 }
 

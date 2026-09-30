@@ -7,7 +7,7 @@
     text-decoration: none;
     font-family: "Noto Sans", sans-serif;
     font-size: 16px;
-    font-weight: 500;
+    font-weight: 400;
     color: var(--grey);
 }
 
@@ -36,14 +36,26 @@ button, a {
     cursor: pointer;
 }
 
+code {
+    font-family: monospace;
+}
+
 /** 
  * Utils Classes
  * 
  */
 .coming-soon {
     position: relative;
+/*    text-decoration: line-through;
+    text-decoration-color: var(--grey-1);
+    text-decoration-thickness: 2px;*/
 }
 
+.coming-soon::after {
+    content: " —›WIP";
+
+}
+/*
 .coming-soon::before {
     content: "coming soon";
     position: absolute;
@@ -59,6 +71,7 @@ button, a {
     padding: 0px 3px;
     z-index: -10;
 }
+*/
 
 .highlight {
     font-weight: 500;
@@ -68,6 +81,7 @@ button, a {
     border-radius: 15px / 10px;
     border: none;
     padding: 0.1rem 0.3rem;
+    font-family: monospace;
 }
 
 
@@ -119,7 +133,7 @@ nav.page_nav a > span {
     width: 80%;
     mix-blend-mode: difference;
     font-size: 1rem;
-    font-weight: 700;
+    font-weight: 600;
     opacity: 0;
     /* transition: opacity 0.8s ease-in; */
 }
@@ -157,7 +171,7 @@ header > div:first-child > button:hover {
 
 header h4 {
     color: var(--black);
-    font-weight: 700;
+    font-weight: 600;
 }
 
 /*
@@ -178,7 +192,7 @@ main > section > p {
 
 a.section-link,
 main > section > p > a {
-    font-weight: 700;
+    font-weight: 600;
     color: var(--black);
     text-decoration: underline;
     text-decoration-color: var(--grey-1);
@@ -203,7 +217,7 @@ main > section.projects > nav > ul button {
 }
 
 main > section.projects > nav > ul button.active {
-    font-weight: 700;
+    font-weight: 600;
     color: var(--black);
     text-decoration: underline;
     text-decoration-color: var(--grey-1);
@@ -225,6 +239,7 @@ section.projects > div > .list a {
     display: inline-block;
     text-decoration: underline;
     text-decoration-thickness: 2px;
+    text-decoration-color: var(--grey-1);
     padding: 0 0.5rem;
     margin-bottom:  0.8rem;
 }
