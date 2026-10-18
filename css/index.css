@@ -52,7 +52,7 @@ code {
 }
 
 .coming-soon::after {
-    content: " —›WIP";
+    content: "(wip)";
 
 }
 /*
@@ -138,6 +138,12 @@ nav.page_nav a > span {
     /* transition: opacity 0.8s ease-in; */
 }
 
+.transistion_wrapper > .fade_content > .big_intro {
+    font-size: 10vw;
+    font-weight: 100;
+    letter-spacing: 0px;
+}
+
 
 /* 
  * Header
@@ -203,6 +209,10 @@ main > section > p > a {
 main > section.projects {
     padding-top: 2rem;
     max-width: 512px;
+}
+
+main > section.projects > nav {
+    overflow-x: auto;
 }
 
 main > section.projects > nav > ul {
