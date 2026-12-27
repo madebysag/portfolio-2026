@@ -46,6 +46,7 @@ code {
  */
 .coming-soon {
     position: relative;
+    color: var(--grey);
 /*    text-decoration: line-through;
     text-decoration-color: var(--grey-1);
     text-decoration-thickness: 2px;*/
